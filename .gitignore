@@ -1,0 +1,8 @@
+/UrbanSound8K/
+/AIT202- Description of Coursework_Group project*.pdf
+.DS_Store
+/.venv/
+__pycache__/
+/outputs/
+*.pt
+*.pth
