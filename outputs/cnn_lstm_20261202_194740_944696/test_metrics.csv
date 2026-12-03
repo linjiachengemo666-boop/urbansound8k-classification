@@ -1,0 +1,2 @@
+test_fold,checkpoint,selected_epoch,test_clips,correct,test_loss,test_accuracy,test_macro_f1
+10,best_cnn_lstm.pt,32,837,591,0.9909042101642707,0.7060931899641577,0.7175808548927307

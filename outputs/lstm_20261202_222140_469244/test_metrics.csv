@@ -1,0 +1,2 @@
+test_fold,num_layers,selected_epoch,checkpoint,test_clips,test_loss,test_accuracy,test_macro_f1
+10,1,38,best_lstm.pt,837,1.7786426833311146,0.5400238948626045,0.5458419322967529
