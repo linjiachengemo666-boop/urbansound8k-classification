@@ -1,2 +1,0 @@
-test_fold,num_layers,selected_epoch,checkpoint,test_clips,test_loss,test_accuracy,test_macro_f1
-10,1,16,best_transformer.pt,837,2.3690071453472763,0.5567502986857825,0.5887024998664856

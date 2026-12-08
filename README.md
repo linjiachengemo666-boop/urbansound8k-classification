@@ -23,4 +23,4 @@ Use the repository root as the notebook working directory. The recorded environm
 - `Overall_Comparison.ipynb` reads saved notebook outputs and CSV logs. Keep the original outputs intact and use a separate working copy for new experiments. New runs generate timestamped directories, so update the saved paths when switching runs.
 - `.\.venv\Scripts\python.exe main.py` trains the standalone CNN for 25 epochs, using fold 9 for validation and reserving fold 10 for testing. It saves training history and the best validation macro-F1 checkpoint under `outputs/`. The script does not evaluate the test set.
 
-The repository includes baseline results, referenced training histories and selected checkpoints. New run directories and local environments are ignored by default.
+The tracked outputs cover the December 8 SpecAugment study (24 training histories and four selected checkpoints). For the archived December 2 and 7 experiments, use a separate checkout of [commit 5aa9826](https://github.com/linjiachengemo666-boop/urbansound8k-classification/tree/5aa98267bbb0ddeeb167422dd80713cb5136779d). New run directories and local environments are ignored by default.
