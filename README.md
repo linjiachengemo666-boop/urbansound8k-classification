@@ -33,7 +33,7 @@ The recorded environment used PyTorch and torchaudio 2.11.0 with CUDA 12.8. [req
 
 Use the repository root as the notebook working directory. Each [model output directory](outputs/) contains six training histories and one selected checkpoint. Test predictions are stored in the four model notebooks. Keep their saved cell outputs intact because the comparison notebook reads them directly.
 
-Run the main analysis sections in order. Use a separate copy for optional training cells, which create timestamped directories. To run the **Archive** sections without SpecAugment, use a separate checkout of [the earlier experiments](https://github.com/linjiachengemo666-boop/urbansound8k-classification/tree/5aa98267bbb0ddeeb167422dd80713cb5136779d).
+Run the main analysis sections in order. Use a separate copy for optional training cells, which create timestamped directories.
 
 ### Train the standalone CNN
 
