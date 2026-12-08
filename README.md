@@ -35,10 +35,6 @@ Use the repository root as the notebook working directory. Each [model output di
 
 Run the main analysis sections in order. Use a separate copy for optional training cells, which create timestamped directories.
 
-### Train the standalone CNN
+### Training entry points
 
-```powershell
-.\.venv\Scripts\python.exe main.py
-```
-
-[main.py](main.py) uses [cnn.py](cnn.py) and [data.py](data.py) for a separate 25-epoch CNN training run. It writes the history and best validation checkpoint under `outputs/` and leaves fold 10 unevaluated. Use the model notebooks for the 40-epoch experiments in the table.
+Each model notebook defines its own architecture and SpecAugment training loop. For CNN, open [cnn.ipynb](cnn.ipynb), run the setup and analysis cells, then continue with **Optional training and prediction** in a working copy. The [data module](data.py) supplies the audio loader, fold split and log-Mel settings used by [Data Processing and EDA](Data_Processing_EDA.ipynb).
