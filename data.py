@@ -10,7 +10,7 @@ DATASET_DIR = Path(__file__).resolve().parent.parent / "UrbanSound8K"
 CSV_PATH = DATASET_DIR / "metadata" / "UrbanSound8K.csv"
 AUDIO_DIR = DATASET_DIR / "audio"
 
-SAMPLE_RATE = 16_000           
+SAMPLE_RATE = 16_000
 CLIP_SAMPLES = 4 * SAMPLE_RATE
 MEL = torchaudio.transforms.MelSpectrogram(
     sample_rate=SAMPLE_RATE, n_fft=400, hop_length=160, n_mels=64, center=False,
